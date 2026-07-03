@@ -1,7 +1,7 @@
 # Consulta CRF Caixa
 
 <p align="center">
-  <img src="./docs/demo.gif" alt="Demonstração da automação" width="600">
+  <img src="./docs/crf.gif" alt="Demonstração da automação" width="600">
 </p>
 
 <p align="center">
